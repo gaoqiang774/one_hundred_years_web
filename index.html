@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>百年孤独 - 马尔克斯的神奇世界</title>
+    <meta name="description" content="一个关于孤独、家族、时间与命运的故事。探索马尔克斯笔下的马孔多与布恩迪亚家族。">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="section hero" id="home">
+        <div class="container">
+            <h1>百年孤独</h1>
+            <p>“多年以后，面对行刑队，奥雷里亚诺·布恩迪亚上校将会回想起父亲带他去见识冰块的那个遥远的下午。”</p>
+        </div>
+    </header>
+
+    <!-- Intro Section -->
+    <section class="section" id="story">
+        <div class="container">
+            <div class="glass-card">
+                <h2>马孔多：梦境与现实的交界</h2>
+                <p style="margin-top: 20px;">
+                    在一片沼泽地之中，何塞·阿尔卡蒂奥·布恩迪亚建立了马孔多。这里曾是一个与世隔绝的乐土，人们在清晨的鸟鸣中醒来，见证着吉卜赛人带来的每一项“科学发明”。
+                </p>
+                <p style="margin-top: 20px;">
+                    然而，时间的流逝在马孔多并非线性的，而是圆环。布恩迪亚家族的七代人，在这片土地上经历了繁荣、战争、爱情与最终的消亡。每一个名字的重复，都预示着命运的轮回。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quotes Section -->
+    <section class="section" style="background-color: #283618;">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 50px;">家族箴言</h2>
+            <div class="quote-container glass-card">
+                <p class="quote" id="quote-display" onclick="nextQuote()">
+                    “孤独是一个人最好的朋友。”
+                </p>
+                <p style="margin-top: 30px; opacity: 0.6; font-size: 0.9rem;">(点击格言切换下一个)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Family Tree Section -->
+    <section class="section family-tree" id="family">
+        <div class="container">
+            <h2 style="text-align: center;">布恩迪亚家族</h2>
+            <div class="char-grid">
+                <div class="char-node glass-card">
+                    <h3>何塞·阿尔卡蒂奥·布恩迪亚</h3>
+                    <span>家族第一代</span>
+                    <p>马孔多的缔造者，一个拥有无穷好奇心与疯狂想象力的探险家。</p>
+                </div>
+                <div class="char-node glass-card">
+                    <h3>乌尔苏拉·伊瓜兰</h3>
+                    <span>家族之母</span>
+                    <p>坚韧不拔的女性，活了百余岁，她是布恩迪亚家族唯一的坐标与理性。</p>
+                </div>
+                <div class="char-node glass-card">
+                    <h3>奥雷里亚诺·布恩迪亚上校</h3>
+                    <span>家族传奇</span>
+                    <p>发动过三十二场战争，制作金小鱼度过余生，他是孤独最深刻的化身。</p>
+                </div>
+                <div class="char-node glass-card">
+                    <h3>俏姑娘雷梅黛丝</h3>
+                    <span>纯洁与升天</span>
+                    <p>美到令人疯狂，却对世界毫无知觉，最终在一阵清风中乘着床单升天。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="section" style="min-height: auto; padding: 40px 20px; background-color: #1a2212;">
+        <div class="container" style="text-align: center;">
+            <p>“注定经受百年孤独的家族，绝不会有第二次机会在大地上出现。”</p>
+            <p style="margin-top: 20px; font-size: 0.8rem; opacity: 0.5;">基于 加西亚·马尔克斯 作品 《百年孤独》 创作</p>
+        </div>
+    </footer>
+
+    <div id="butterflies"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
